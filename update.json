@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.4/SoTayQCVN-v1.0.4.apk",
-  "changelog": "• Nâng cấp triệt để luồng AI đọc & tóm tắt PDF/Word (4 Module chống bịa đặt):\n  1. Tiền xử lý chuyên biệt: bóc tách Word (.docx) giữ nguyên bảng biểu sang Markdown Table; cảnh báo/convert file .doc đời cũ; đọc PDF 2 lớp (Text + tự động chuyển OCR/Vision khi < 50 ký tự/trang); tự động chuẩn hóa lỗi font tiếng Việt TCVN3/VNI sang UTF-8\n  2. Cơ chế chặn lỗi đầu vào (Guardrail): chặn AI nếu nội dung < 50 ký tự hoặc > 15% ký tự lỗi font, tuyệt đối không đoán từ tên file\n  3. Prompt chống bịa đặt (temperature = 0) + chia đoạn gối đầu cho tài liệu dài, xuất JSON chuẩn kèm 3–5 trích dẫn nguyên văn (source_citations)\n  4. Giao diện Đối chiếu Song song (Split View) cho Quản trị viên: trái xem file gốc, phải sửa tóm tắt, xem văn bản thô, chạy lại bằng OCR và chỉ hiển thị chính thức sau khi bấm Xác nhận & Xuất bản"
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.5/SoTayQCVN-v1.0.5.apk",
+  "changelog": "• Sửa lỗi không đồng bộ được danh mục quy chuẩn từ LuatVietnam.vn trên điện thoại (giờ đây app tự kết nối trực tiếp https://luatvietnam.vn/quy-chuan-viet-nam.html và cập nhật kho QCVN ngay trên máy không cần bật máy chủ PC)\n• Sửa lỗi lưu cài đặt API Key (Gemini / OpenAI) trực tiếp trên điện thoại\n• Sửa lỗi ô nhập Gmail bị ép nhỏ chiều cao trên màn hình điện thoại (nâng lên 48px rộng toàn chiều ngang, dễ gõ và bấm)\n• Nâng cấp trình kiểm tra cập nhật update.json (xử lý BOM UTF-8 & thông báo lỗi rõ ràng)"
 }
