@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.1/SoTayQCVN-v1.0.1.apk",
-  "changelog": "• Sửa triệt để lỗi không xem được file quy chuẩn khi chưa kết nối máy chủ PC\n• Tích hợp sẵn Trình đọc tài liệu QCVN trực tiếp ngay trong app: nhúng sẵn toàn văn của 354 tệp PDF/Word/Excel đọc 100% Offline, hỗ trợ tìm kiếm từ khóa trong văn bản, phóng to/thu nhỏ chữ và Xuất/In PDF ngay trên điện thoại\n• Liên kết trực tiếp 457/457 tệp PDF/Word/Scan gốc từ kho Google Drive để xem nguyên bản trực tiếp trong app hoặc tải về máy mà không cần bật máy tính\n• Giữ nguyên 100% dữ liệu QCVN đã lưu (Bookmark & ghi chú cục bộ) khi cập nhật"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.3/SoTayQCVN-v1.0.3.apk",
+  "changelog": "• Bổ sung Trình duyệt nội bộ tích hợp (InAppBrowserActivity): mở trực tiếp https://thuvienphapluat.vn/ ngay trong ứng dụng khi có mạng (có nút TVPL trên thanh tiêu đề và nút Tra cứu TVPL trực tiếp trong từng QCVN)\n• Bổ sung chế độ Xem kho Google Drive theo Gmail (giới hạn Chỉ xem — View-Only): người dùng nhập Gmail đã được cấp quyền để đăng nhập và xem trực tiếp tài liệu lớn ngay trong ứng dụng, chặn nút tải xuống/chỉnh sửa, kèm nút Gửi yêu cầu cấp quyền Chỉ xem nhanh tới chủ sở hữu\n• Giữ nguyên 145 tệp QCVN gốc đóng gói sẵn mở trực tiếp 100% Offline bằng trình đọc PDF Android tích hợp (PdfRenderer)"
 }
