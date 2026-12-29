@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.3/SoTayQCVN-v1.0.3.apk",
-  "changelog": "• Bổ sung Trình duyệt nội bộ tích hợp (InAppBrowserActivity): mở trực tiếp https://thuvienphapluat.vn/ ngay trong ứng dụng khi có mạng (có nút TVPL trên thanh tiêu đề và nút Tra cứu TVPL trực tiếp trong từng QCVN)\n• Bổ sung chế độ Xem kho Google Drive theo Gmail (giới hạn Chỉ xem — View-Only): người dùng nhập Gmail đã được cấp quyền để đăng nhập và xem trực tiếp tài liệu lớn ngay trong ứng dụng, chặn nút tải xuống/chỉnh sửa, kèm nút Gửi yêu cầu cấp quyền Chỉ xem nhanh tới chủ sở hữu\n• Giữ nguyên 145 tệp QCVN gốc đóng gói sẵn mở trực tiếp 100% Offline bằng trình đọc PDF Android tích hợp (PdfRenderer)"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.4/SoTayQCVN-v1.0.4.apk",
+  "changelog": "• Nâng cấp triệt để luồng AI đọc & tóm tắt PDF/Word (4 Module chống bịa đặt):\n  1. Tiền xử lý chuyên biệt: bóc tách Word (.docx) giữ nguyên bảng biểu sang Markdown Table; cảnh báo/convert file .doc đời cũ; đọc PDF 2 lớp (Text + tự động chuyển OCR/Vision khi < 50 ký tự/trang); tự động chuẩn hóa lỗi font tiếng Việt TCVN3/VNI sang UTF-8\n  2. Cơ chế chặn lỗi đầu vào (Guardrail): chặn AI nếu nội dung < 50 ký tự hoặc > 15% ký tự lỗi font, tuyệt đối không đoán từ tên file\n  3. Prompt chống bịa đặt (temperature = 0) + chia đoạn gối đầu cho tài liệu dài, xuất JSON chuẩn kèm 3–5 trích dẫn nguyên văn (source_citations)\n  4. Giao diện Đối chiếu Song song (Split View) cho Quản trị viên: trái xem file gốc, phải sửa tóm tắt, xem văn bản thô, chạy lại bằng OCR và chỉ hiển thị chính thức sau khi bấm Xác nhận & Xuất bản"
 }
