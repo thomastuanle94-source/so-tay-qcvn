@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.6/SoTayQCVN-v1.0.6.apk",
-  "changelog": "• Sửa triệt để lỗi tràn khung màn hình sang bên phải trên điện thoại khi mở chi tiết tài liệu có tên file dài (lỗi CSS invalid `inset-x: 0` trong `.mobile-bottom-sheet` khiến nút Sửa, Xóa, Đóng `✕`, Mở rộng và Xuất PDF bị cắt mất ngoài mép phải)\n• Khóa chống tràn ngang toàn ứng dụng (`left: 0; right: 0; max-width: 100vw`) và tự động xuống dòng chuẩn (`overflow-wrap: anywhere`) cho tên file, tiêu đề và trích yếu dài\n• Cải thiện phản hồi ngay khi nhấn nút 'Xem trực tiếp (Chỉ xem)' cho các tài liệu lớn trên kho Drive"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.7/SoTayQCVN-v1.0.7.apk",
+  "changelog": "• Nâng cấp toàn diện giao diện UI/UX dịu mắt, hiện đại với font Be Vietnam Pro sắc nét (line-height 1.58), bo góc mềm mại và thanh điều hướng bên trái có thể thu gọn trên Laptop/Desktop\n• Tích hợp Hệ thống Tùy chỉnh Màu sắc động (Dynamic Theme Engine) xem trước trực tiếp (Live Preview): 4 chế độ hiển thị (Sáng #F8FAFC, Tối #0F172A, Dịu mắt giấy ấm Sepia #F5F2EB, Tự động theo thiết bị), 6 bộ màu cài sẵn 1 chạm và 4 bộ chọn màu tự do (Bảng màu + mã Hex)\n• Tự động cân bằng tương phản chữ trên nút (--color-on-primary), đồng bộ màu thanh trạng thái Android, lưu tự động vào bộ nhớ máy & cơ sở dữ liệu, kèm nút Khôi phục mặc định"
 }
