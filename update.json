@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.7/SoTayQCVN-v1.0.7.apk",
-  "changelog": "• Nâng cấp toàn diện giao diện UI/UX dịu mắt, hiện đại với font Be Vietnam Pro sắc nét (line-height 1.58), bo góc mềm mại và thanh điều hướng bên trái có thể thu gọn trên Laptop/Desktop\n• Tích hợp Hệ thống Tùy chỉnh Màu sắc động (Dynamic Theme Engine) xem trước trực tiếp (Live Preview): 4 chế độ hiển thị (Sáng #F8FAFC, Tối #0F172A, Dịu mắt giấy ấm Sepia #F5F2EB, Tự động theo thiết bị), 6 bộ màu cài sẵn 1 chạm và 4 bộ chọn màu tự do (Bảng màu + mã Hex)\n• Tự động cân bằng tương phản chữ trên nút (--color-on-primary), đồng bộ màu thanh trạng thái Android, lưu tự động vào bộ nhớ máy & cơ sở dữ liệu, kèm nút Khôi phục mặc định"
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.8/SoTayQCVN-v1.0.8.apk",
+  "changelog": "• Sửa triệt để lỗi không vuốt cảm ứng / không kéo cuộn lên xuống được trên điện thoại Android (gỡ bỏ `overflow-x: hidden` trên thẻ `html`/`body` gây kẹt vùng cuộn trên Android WebView, chuyển sang `overflow-x: clip` chuẩn và bổ sung `touch-action: pan-y` + `-webkit-overflow-scrolling: touch` cho toàn trang và tất cả ngăn kéo chi tiết, bảng màu, modal)"
 }
