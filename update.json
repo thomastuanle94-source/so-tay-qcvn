@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.5/SoTayQCVN-v1.0.5.apk",
-  "changelog": "• Sửa lỗi không đồng bộ được danh mục quy chuẩn từ LuatVietnam.vn trên điện thoại (giờ đây app tự kết nối trực tiếp https://luatvietnam.vn/quy-chuan-viet-nam.html và cập nhật kho QCVN ngay trên máy không cần bật máy chủ PC)\n• Sửa lỗi lưu cài đặt API Key (Gemini / OpenAI) trực tiếp trên điện thoại\n• Sửa lỗi ô nhập Gmail bị ép nhỏ chiều cao trên màn hình điện thoại (nâng lên 48px rộng toàn chiều ngang, dễ gõ và bấm)\n• Nâng cấp trình kiểm tra cập nhật update.json (xử lý BOM UTF-8 & thông báo lỗi rõ ràng)"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/thomastuanle94-source/so-tay-qcvn/releases/download/v1.0.6/SoTayQCVN-v1.0.6.apk",
+  "changelog": "• Sửa triệt để lỗi tràn khung màn hình sang bên phải trên điện thoại khi mở chi tiết tài liệu có tên file dài (lỗi CSS invalid `inset-x: 0` trong `.mobile-bottom-sheet` khiến nút Sửa, Xóa, Đóng `✕`, Mở rộng và Xuất PDF bị cắt mất ngoài mép phải)\n• Khóa chống tràn ngang toàn ứng dụng (`left: 0; right: 0; max-width: 100vw`) và tự động xuống dòng chuẩn (`overflow-wrap: anywhere`) cho tên file, tiêu đề và trích yếu dài\n• Cải thiện phản hồi ngay khi nhấn nút 'Xem trực tiếp (Chỉ xem)' cho các tài liệu lớn trên kho Drive"
 }
